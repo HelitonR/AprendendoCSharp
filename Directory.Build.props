@@ -1,0 +1,6 @@
+<Project>
+  <!-- Permite rodar os projetos também se você tiver só uma versão mais nova do .NET -->
+  <PropertyGroup>
+    <RollForward>Major</RollForward>
+  </PropertyGroup>
+</Project>

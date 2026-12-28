@@ -1,0 +1,36 @@
+<Solution>
+  <Folder Name="/Fase1-Fundamentos/">
+    <Project Path="Fase1-Fundamentos/00-Exemplo/00-Exemplo.csproj" />
+    <Project Path="Fase1-Fundamentos/01-Temperatura/01-Temperatura.csproj" />
+    <Project Path="Fase1-Fundamentos/02-ParOuImpar/02-ParOuImpar.csproj" />
+    <Project Path="Fase1-Fundamentos/03-Tabuada/03-Tabuada.csproj" />
+    <Project Path="Fase1-Fundamentos/04-MediaDeNotas/04-MediaDeNotas.csproj" />
+    <Project Path="Fase1-Fundamentos/05-FizzBuzz/05-FizzBuzz.csproj" />
+    <Project Path="Fase1-Fundamentos/06-Projeto-Adivinhacao/06-Projeto-Adivinhacao.csproj" />
+  </Folder>
+  <Folder Name="/Fase2-OrganizarCodigo/">
+    <Project Path="Fase2-OrganizarCodigo/00-Exemplo/00-Exemplo.csproj" />
+    <Project Path="Fase2-OrganizarCodigo/01-Primos/01-Primos.csproj" />
+    <Project Path="Fase2-OrganizarCodigo/02-MaiorMenorSoma/02-MaiorMenorSoma.csproj" />
+    <Project Path="Fase2-OrganizarCodigo/03-Palindromo/03-Palindromo.csproj" />
+    <Project Path="Fase2-OrganizarCodigo/04-AdivinhacaoSemErro/04-AdivinhacaoSemErro.csproj" />
+    <Project Path="Fase2-OrganizarCodigo/05-ContarPalavras/05-ContarPalavras.csproj" />
+    <Project Path="Fase2-OrganizarCodigo/06-Projeto-ListaDeTarefas/06-Projeto-ListaDeTarefas.csproj" />
+  </Folder>
+  <Folder Name="/Fase3-Objetos/">
+    <Project Path="Fase3-Objetos/00-Exemplo/00-Exemplo.csproj" />
+    <Project Path="Fase3-Objetos/01-Produto/01-Produto.csproj" />
+    <Project Path="Fase3-Objetos/02-ContaBancaria/02-ContaBancaria.csproj" />
+    <Project Path="Fase3-Objetos/03-Formas/03-Formas.csproj" />
+    <Project Path="Fase3-Objetos/04-TarefasComClasse/04-TarefasComClasse.csproj" />
+    <Project Path="Fase3-Objetos/05-Projeto-Biblioteca/05-Projeto-Biblioteca.csproj" />
+  </Folder>
+  <Folder Name="/Fase4-DiaADia/">
+    <Project Path="Fase4-DiaADia/00-Exemplo/00-Exemplo.csproj" />
+    <Project Path="Fase4-DiaADia/01-NomesComLinq/01-NomesComLinq.csproj" />
+    <Project Path="Fase4-DiaADia/02-MaxMinSum/02-MaxMinSum.csproj" />
+    <Project Path="Fase4-DiaADia/03-BibliotecaComJson/03-BibliotecaComJson.csproj" />
+    <Project Path="Fase4-DiaADia/04-ConsultaCep/04-ConsultaCep.csproj" />
+    <Project Path="Fase4-DiaADia/06-Projeto-ControleDeGastos/06-Projeto-ControleDeGastos.csproj" />
+  </Folder>
+</Solution>
