@@ -14,6 +14,10 @@ dotnet run --project Fase1-Fundamentos/00-Exemplo
 
 Para os outros, troque o caminho. O enunciado de cada exercício está no topo do `Program.cs`.
 
+## Progresso
+
+O [Progresso.md](Progresso.md) é o seu diário de estudo: onde você parou, as dúvidas de cada exercício e o que aprendeu. Com o Claude Code aberto nesta pasta, avise quando terminar um exercício: ele confere e, se estiver certo, faz o registro.
+
 ## Ordem
 
 Em cada fase, comece pelo `00-Exemplo` e siga os números. O último é o projeto da fase.
